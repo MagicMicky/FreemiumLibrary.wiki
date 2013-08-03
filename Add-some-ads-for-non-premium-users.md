@@ -21,12 +21,8 @@ You can also set up your test devices for your ads using the following `setTestD
 
 ```
 Set<String> testDevices = new HashSet<String>();
-testDevices.add("0E557AC2944D4369AAFD4EA392B2274C");
-testDevices.add("D5FB2547F150FC4EA66A7234ECA423C2");
-testDevices.add("13065113B2B4B813D307F763A2A69105");
-testDevices.add("A56AB84A664783F4A3D5249C058FBCCE");
-testDevices.add("F3E066E5E4928CAC97BDB9B619FA29F9");
-testDevices.add("8BE348CB7AEB8287B0D26520511A2ED3");
+testDevices.add("myfirstdeviceid");
+testDevices.add("myseconddeviceid");
 this.setTestDevice(testDevices);
 ```
 

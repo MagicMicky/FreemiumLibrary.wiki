@@ -15,3 +15,8 @@ this.setAppPublicKey("longsentenceofweirdlettersandnumb3rs");
 ```
 
 You can find your app's base64-encoded public key in your application's page on Google Play Developer Console. Note that this is NOT your "developer public key".
+
+
+## WARNING:
+**This library might not be safe for your need. It suits easily mine, but doesn't use the "developers payload" (that is advised by Google)**
+This answer on StackOverflow says that the developer's Payload field isn't mandatory if you don't have custom server to deal with the user's purchase ids. This is why it isn't implemented in this 'simple' library

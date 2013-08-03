@@ -1,8 +1,8 @@
 To use this library, you first need to extend AdsFragmentActivity instead of the simple FramgentActivity. Then, on your onCreate or onResume(), you can personalize what you want to use:
-* Add some ads when the user is not premium
-* Show an upgrade button in the drawer menu
-* Show a premium button in the ActionBar Menu.
-
+* [Add some ads when the user is not premium](https://github.com/MagicMicky/FreemiumLibrary/wiki/Add-some-ads-for-non-premium-users)
+* [Show an upgrade button in the drawer menu](https://github.com/MagicMicky/FreemiumLibrary/wiki/Add-an-upgrade-link-in-the-app's-drawer)
+* [Show a premium button in the ActionBar Menu](https://github.com/MagicMicky/FreemiumLibrary/wiki/Add-a-link-to-upgrade-on-the-ActionBar's-menu).
+* Hide some features to non-premium users.
 
 But first, you will need to do two things : set up your premium package id using the following method:
 ```

@@ -3,3 +3,18 @@ Here are some tips for this library
 ## Use of ActionBarCompat
 To use ActionBarCompat, you just need to modify `AdsFragmentActivity.java` and replace `FragmentActiviy` by `ActionBarActivity`.
 I suppose you can do the same with ActionBarSherlock, but it hasn't been tested.
+
+##Not typing app's public key/adUnitId all the time
+If you have multiple activities in your application, you can easily define your app's public key and your adUnitId in one of your strings resource file, and use `getString(R.string.adUnitId)`. If your project is Open Source, be sure to check that your strings resource file is on your .gitignore!
+
+##You can put other link to the upgrade package
+You have access to the `void onUpgrade()` method which allows you to launch the upgrade purchase flow. Just call it when you want to launch the in app payment system (i.e.: a user click on a button...
+
+##Other methods
+You have access to other public methods which are described in the library's JavaDoc such as
+```
+boolean isPremiumMenuButton()
+boolean isDoAdsForNonPremium()
+void setAdsViewReplacement(View)
+//...
+```

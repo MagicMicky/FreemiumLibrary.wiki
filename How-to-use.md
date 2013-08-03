@@ -2,3 +2,16 @@ To use this library, you first need to extend AdsFragmentActivity instead of the
 * Add some ads when the user is not premium
 * Show an upgrade button in the drawer menu
 * Show a premium button in the ActionBar Menu.
+
+
+But first, you will need to do two things : set up your premium package id using the following method:
+```
+this.setPremiumPackageSKU("premium_package");
+```
+
+And set up your Your application's public key, encoded in base64. 
+```
+this.setAppPublicKey("longsentenceofweirdlettersandnumb3rs");
+```
+
+You can find your app's base64-encoded public key in your application's page on Google Play Developer Console. Note that this is NOT your "developer public key".

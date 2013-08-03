@@ -1,7 +1,7 @@
 Here are some tips for this library
 
-## Use of ActionBarCompat
-To use ActionBarCompat, you just need to modify `AdsFragmentActivity.java` and replace `FragmentActiviy` by `ActionBarActivity`.
+## Use FreemiumLibrary with ActionBarCompat
+To use ActionBarCompat, you just need to modify `AdsFragmentActivity.java` and replace `FragmentActiviy` by `ActionBarActivity`. You might have to add ActionBarCompat to the dependencies of your project
 I suppose you can do the same with ActionBarSherlock, but it hasn't been tested.
 
 ##Not typing app's public key/adUnitId all the time

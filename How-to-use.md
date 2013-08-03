@@ -2,7 +2,7 @@ To use this library, you first need to extend AdsFragmentActivity instead of the
 * [Add some ads when the user is not premium](https://github.com/MagicMicky/FreemiumLibrary/wiki/Add-some-ads-for-non-premium-users)
 * [Show an upgrade button in the drawer menu](https://github.com/MagicMicky/FreemiumLibrary/wiki/Add-an-upgrade-link-in-the-app's-drawer)
 * [Show a premium button in the ActionBar Menu](https://github.com/MagicMicky/FreemiumLibrary/wiki/Add-a-link-to-upgrade-on-the-ActionBar's-menu).
-* Hide some features to non-premium users.
+* [Hide some features to non-premium users](https://github.com/MagicMicky/FreemiumLibrary/wiki/Hide-some-features-to-non-premium-users)
 
 But first, you will need to do two things : set up your premium package id using the following method:
 ```

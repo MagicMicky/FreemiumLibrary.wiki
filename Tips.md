@@ -10,6 +10,15 @@ If you have multiple activities in your application, you can easily define your 
 ##You can easily launch the Upgrade workflow
 You have access to the `void onUpgrade()` method which allows you to launch the upgrade purchase flow. Just call it when you want to launch the in app payment system (i.e.: a user click on a button...)
 
+##You can simulate that you are a premium user
+To simulate that you are a premium user, just override the `boolean isPremium()` method to return true all the time:
+```
+@Override
+public boolean isPremium() {
+	return true;
+}
+```
+
 ##Other methods
 You have access to other public methods which are described in the library's JavaDoc such as
 ```

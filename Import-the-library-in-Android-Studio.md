@@ -1,6 +1,6 @@
 To import the library to Android Studio, there are two methods that can work.
 
-##Method 1:
+## Method 1:
 1. Open your project in Android Studio
 2. Download the library (using Git, or a zip archive to unzip)
 3. Create a folder "subProject" in your project
@@ -20,7 +20,7 @@ dependencies {
 11. Edit your App Activities to extend AdsFragmentActivity instead of Activity.
 12. Edit the library if you want to [use it with ActionBarCompat](https://github.com/MagicMicky/FreemiumLibrary/wiki/Tips#use-freemiumlibrary-with-actionbarcompat)
 
-##Method 2:
+## Method 2:
 1. Open your project in Android Studio
 2. Download the library (using Git, or a zip archive to unzip)
 3. Go to File > Import Module and import the library as a module
